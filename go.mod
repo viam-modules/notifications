@@ -3,7 +3,7 @@ module notifications
 go 1.26.10
 
 require (
-	go.viam.com/rdk v1.17.0
+	go.viam.com/rdk v1.18.0
 	golang.org/x/image v0.41.0
 )
 
