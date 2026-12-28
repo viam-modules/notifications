@@ -3,7 +3,7 @@ module notifications
 go 1.26.10
 
 require (
-	go.viam.com/rdk v1.20.0
+	go.viam.com/rdk v1.21.0
 	golang.org/x/image v0.41.0
 )
 
@@ -199,7 +199,7 @@ require (
 	go.uber.org/zap v1.28.0 // indirect
 	go.viam.com/api v0.1.623 // indirect
 	go.viam.com/test v1.2.5 // indirect
-	go.viam.com/utils v0.17.1 // indirect
+	go.viam.com/utils v0.18.0 // indirect
 	go.yaml.in/yaml/v3 v3.0.5 // indirect
 	go4.org/unsafe/assume-no-moving-gc v0.0.0-20230525183740-e7c30c78aeb2 // indirect
 	golang.org/x/crypto v0.61.0 // indirect
